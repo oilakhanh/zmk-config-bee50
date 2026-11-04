@@ -18,7 +18,7 @@
 //git checkout 7bd6394
 //&kp LA(LC(F1))      &kp LA(LC(F2))      &kp LA(LC(F3))      &kp LA(LC(F4))
 //&kp LG(LA(LS(F1)))  &kp F24
-//git add . && git commit -m "update alt" && git push
+//git add . && git commit -m "update Alt" && git push
 
 / {
 
@@ -39,7 +39,7 @@
         MODS {
             display-name = "Mods and Navigation";
             bindings = <
-            &kp ESC     &kp SPC     &kp LGUI    &kp LCTRL   &trans          &kp RALT    &kp BSPC    &kp DEL     &kp UNDERSCORE
+            &kp ESC     &kp LCTRL   &kp LGUI    &kp SPC     &trans          &kp RALT    &kp BSPC    &kp DEL     &kp UNDERSCORE
 &sl 2       &sk LCTRL   &sk LSHFT   &sk LGUI    &kp BSPC    &trans          &kp F2      &kp COMMA   &kp UP      &kp DOT     &kp QUESTION
 &kp LC(A)   &sl 8       &mo 3       &sk LALT    &kp ENTER   &trans          &mkp LCLK   &kp LEFT    &kp DOWN    &kp RIGHT   &kp ENTER
 &kp LC(Y)   &kp LC(Z)   &kp LC(X)   &kp LC(C)   &kp LC(V)   &trans          &kp PLUS    &kp HOME    &kp END     &kp MINUS   &trans  
