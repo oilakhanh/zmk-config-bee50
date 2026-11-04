@@ -18,7 +18,7 @@
 //git checkout 7bd6394
 //&kp LA(LC(F1))      &kp LA(LC(F2))      &kp LA(LC(F3))      &kp LA(LC(F4))
 //&kp LG(LA(LS(F1)))  &kp F24
-//git add . && git commit -m "FUNC remap" && git push
+//git add . && git commit -m "update alt" && git push
 
 / {
 
@@ -39,8 +39,8 @@
         MODS {
             display-name = "Mods and Navigation";
             bindings = <
-            &kp ESC     &kp SPC     &kp LGUI    &kp LCTRL   &trans          &kp F2      &kp BSPC    &kp DEL     &kp UNDERSCORE
-&sl 2       &sk LCTRL   &sk LSHFT   &sk LGUI    &kp BSPC    &trans          &kp RALT    &kp COMMA   &kp UP      &kp DOT     &kp QUESTION
+            &kp ESC     &kp SPC     &kp LGUI    &kp LCTRL   &trans          &kp RALT    &kp BSPC    &kp DEL     &kp UNDERSCORE
+&sl 2       &sk LCTRL   &sk LSHFT   &sk LGUI    &kp BSPC    &trans          &kp F2      &kp COMMA   &kp UP      &kp DOT     &kp QUESTION
 &kp LC(A)   &sl 8       &mo 3       &sk LALT    &kp ENTER   &trans          &mkp LCLK   &kp LEFT    &kp DOWN    &kp RIGHT   &kp ENTER
 &kp LC(Y)   &kp LC(Z)   &kp LC(X)   &kp LC(C)   &kp LC(V)   &trans          &kp PLUS    &kp HOME    &kp END     &kp MINUS   &trans  
                                     &trans      &trans      &kp TAB         &kp SPC     &mo 9       &trans
@@ -50,8 +50,8 @@
         XFUN {
             display-name = "Extra Functions";
             bindings = <
-                    &kp F17             &kp UP              &kp DOWN            &kp F24             &trans                  &trans                  &kp LG(LA(LS(F2)))      &kp LG(LA(LS(F3)))      &kp LG(LA(LS(F4)))     
-&kp LA(SPC)         &kp LEFT            &kp RIGHT           &kp F18             &kp F19             &trans                  &kp LG(LA(LS(F5)))      &kp LG(LA(LS(F6)))      &kp LG(LA(LS(F7)))      &kp LG(LA(LS(F8)))      &kp LG(LA(LS(F9)))
+                    &kp F17             &kp LEFT            &kp RIGHT           &kp LC(P)           &trans                  &trans                  &kp LG(LA(LS(F2)))      &kp LG(LA(LS(F3)))      &kp LG(LA(LS(F4)))     
+&kp LA(SPC)         &kp UP              &kp DOWN            &kp F18             &kp F19             &trans                  &kp LG(LA(LS(F5)))      &kp LG(LA(LS(F6)))      &kp LG(LA(LS(F7)))      &kp LG(LA(LS(F8)))      &kp LG(LA(LS(F9)))
 &kp LG(LA(LS(F24))) &kp LG(LA(LS(F22))) &kp LG(LA(LC(F5)))  &kp F20             &kp F21             &trans                  &kp LG(LA(LS(F10)))     &kp LG(LA(LS(F11)))     &kp LG(LA(LS(F12)))     &kp LG(LA(LS(F13)))     &kp LG(LA(LS(F14)))
 &kp LA(F4)          &kp LG(LA(LC(F2)))  &kp LG(LA(LC(F3)))  &kp F22             &kp F23             &trans                  &kp LG(LA(LS(F15)))     &kp LG(LA(LS(F16)))     &kp LG(LA(LS(F17)))     &kp LG(LA(LS(F18)))     &kp LG(LA(LS(F19)))
                                                             &kp LG(LA(LC(F6)))  &kp LG(LA(LC(F7)))  &kp LG(LA(LC(F8)))      &kp LG(LA(LS(F20)))     &kp LG(LA(LS(F21)))     &kp LG(LA(LS(F22)))        
@@ -64,7 +64,7 @@
         &trans  &trans  &trans  &trans  &trans              &msc MOVE_X(-20)    &msc MOVE_Y(20)                     &msc MOVE_Y(-20)    &msc MOVE_X(20)        
 &trans  &kp F1  &trans  &kp F4  &kp F8  &trans              &mkp MCLK           &mmv (MOVE_X(-800)|MOVE_Y(-800))    &mmv MOVE_Y(-1000)  &mmv (MOVE_X(800)|MOVE_Y(-800))   &mkp RCLK
 &kp F3  &kp F7  &trans  &kp F2  &kp F12 &trans              &mkp LCLK           &mmv MOVE_X(-1000)                  &mmv MOVE_Y(1000)   &mmv MOVE_X(1000)                 &trans
-&kp F9  &kp F10 &trans  &kp F5 &kp F11  &trans              &trans              &mmv (MOVE_X(-800)|MOVE_Y(800))     &msc MOVE_X(50)     &mmv (MOVE_X(800)|MOVE_Y(800))    &trans
+&kp F9  &kp F10 &trans  &kp F5  &kp F11 &trans              &trans              &mmv (MOVE_X(-800)|MOVE_Y(800))     &msc MOVE_X(50)     &mmv (MOVE_X(800)|MOVE_Y(800))    &trans
                         &kp F6  &trans  &kp INS             &trans              &trans                              &trans
             >;
         };
@@ -74,8 +74,8 @@
             bindings = <
 &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_CLR  &kp RCTRL   &trans          &trans      &trans      &trans      &trans                                      
 &kp KP_NUMLOCK  &kp F1  &kp PG_UP       &kp F4  &kp F8  &trans          &sk LGUI    &sk LALT    &sk LSHFT   &sk LCTRL   &trans
-&kp F7          &kp F7  &kp SCROLLLOCK  &kp F2  &kp F12 &trans          &trans      &trans      &trans      &trans  &trans
-&kp F9          &kp F10 &kp PG_DN       &kp F5  &kp F11 &trans          &trans      &trans      &trans      &trans  &trans
+&kp F7          &kp F7  &kp PG_DN       &kp F2  &kp F12 &trans          &trans      &trans      &trans      &trans  &trans
+&kp F9          &kp F10 &kp SCROLLLOCK  &kp F5  &kp F11 &trans          &trans      &trans      &trans      &trans  &trans
                                         &kp F6  &trans  &kp INS         &trans      &trans      &trans      
             >;
         };
@@ -127,11 +127,11 @@
         SYMB {
             display-name = "All Symbols";
             bindings = <
-                &kp EXCL        &kp AT              &kp HASH        &kp DLLR        &trans                      &trans          &kp LPAR        &kp RPAR        &kp UNDERSCORE     
-&kp GRAVE       &kp PRCNT       &kp CARET           &kp AMPS        &kp STAR        &trans                      &kp EQUAL       &kp PLUS        &kp QUESTION    &kp LEFT_BRACKET    &kp RIGHT_BRACKET     
-&kp SEMICOLON   &kp LESS_THAN   &kp GREATER_THAN    &kp TILDE       &trans          &trans                      &kp SLASH       &kp COMMA       &kp DOT         &kp COLON           &kp DOUBLE_QUOTES
-&trans          &kp LC(PG_UP)   &kp LC(PG_DN)       &kp LA(LEFT)    &kp LA(RIGHT)   &trans                      &kp PIPE        &kp BACKSLASH   &kp LEFT_BRACE  &kp RIGHT_BRACE     &trans
-                                                    &trans          &mo 10          &trans                      &trans          &trans          &trans     
+            &kp EXCL        &kp AT              &kp HASH        &kp DLLR        &trans                      &kp RIGHT_BRACKET   &kp LPAR    &kp RPAR        &kp UNDERSCORE
+&kp GRAVE   &kp PRCNT       &kp CARET           &kp AMPS        &kp LC(PG_UP)   &trans                      &kp EQUAL           &kp PLUS    &kp QUESTION    &kp DOUBLE_QUOTES   &kp LEFT_BRACKET
+&kp TILDE   &kp LESS_THAN   &kp GREATER_THAN    &kp STAR        &kp LC(PG_DN)   &trans                      &kp SLASH           &kp COMMA   &kp DOT         &kp COLON           &kp SEMICOLON
+&trans      &trans          &trans              &kp LA(LEFT)    &kp LA(RIGHT)   &trans                      &kp BACKSLASH       &kp PIPE    &kp LEFT_BRACE  &kp RIGHT_BRACE     &trans
+                                                &trans          &mo 10          &trans                      &trans              &trans      &trans     
             >;
         };
 
@@ -157,14 +157,6 @@
             flavor = "tap-preferred";
             bindings = <&kp>, <&kp>;
         };
-        lt_rv: layer_tap_reverse {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <150>;
-            quick-tap-ms = <0>;
-            bindings = <&kp>, <&sl>;
-        };
         mo_sl: mo_sl {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -172,22 +164,6 @@
             tapping-term-ms = <125>;
             bindings = <&mo>, <&sl>;
             display-name = "Mo-Sl";
-        };
-        mo_kp: mo_kp {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "hold-preferred";
-            tapping-term-ms = <125>;
-            bindings = <&mo>, <&kp>;
-            display-name = "Mo-Kp";
-        };
-        lt: layer_tap {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <150>;
-            bindings = <&mo>, <&kp>;
-            display-name = "Layer-Tap";
         };
         sk: sticky_key {
             compatible = "zmk,behavior-sticky-key";
@@ -221,30 +197,9 @@
         };
         combo_LALT {
             timeout-ms = <50>;
-            key-positions = <33 34>;
+            key-positions = <32 33>;
             bindings = <&kp LALT>;
         };
-
-        combo_UP_right_half {
-            timeout-ms = <50>;
-            key-positions = <37 38>;
-            bindings = <&kp UP>;
-        }; 
-        combo_DOWN_right_half {
-            timeout-ms = <50>;
-            key-positions = <38 39>;
-            bindings = <&kp DOWN>;
-        }; 
-        combo_RIGHT_right_half {
-            timeout-ms = <50>;
-            key-positions = <40 41>;
-            bindings = <&kp RIGHT>;
-        }; 
-        combo_LEFT_right_half {
-            timeout-ms = <50>;
-            key-positions = <39 40>;
-            bindings = <&kp LEFT>;
-        }; 
 
         combo_NUM2_sl {
             timeout-ms = <50>;
