@@ -16,9 +16,9 @@
 #define SYMB 9
 #define MOD2 10
 //git checkout 7bd6394
-//&kp LA(LC(F1))      &kp LA(LC(F2))      &kp LA(LC(F3))      &kp LA(LC(F4))
-//&kp LG(LA(LS(F1)))  &kp F24
-//git add . && git commit -m "update Alt" && git push
+//F13-F16 
+//&kp LA(LC(F2))  &kp LA(LC(F4)) &kp LA(LC(F1)) &kp LA(LC(F3))
+//git add . && git commit -m "Update Arrows" && git push
 
 / {
 
@@ -32,14 +32,14 @@
 &kp Q   &kp W   &kp E   &kp R   &kp T   &none               &kp Y   &kp U    &kp I    &kp O         &kp P    
 &kp A   &kp S   &kp D   &kp F   &kp G   &none               &kp H   &kp J    &kp K    &kp L         &kp SINGLE_QUOTE
 &kp TAB &kp Z   &kp X   &kp C   &kp V   &none               &kp B   &kp N    &kp M    &kp CAPSLOCK  &kp RALT
-                &mo_sl 5 7  &mo 1   &kp LSHFT               &mo 5   &kp SPC  &mo 4
+                &mo_sl 5 7  &mo 1   &ht LSHFT SPC           &mo 5   &kp SPC  &mo 4
             >;            
         };
 
         MODS {
             display-name = "Mods and Navigation";
             bindings = <
-            &kp ESC     &kp LCTRL   &kp LGUI    &kp SPC     &trans          &kp STAR    &kp BSPC    &kp DEL     &kp UNDERSCORE
+            &kp ESC     &kp LEFT    &kp LGUI    &kp RIGHT   &trans          &kp STAR    &kp BSPC    &kp DEL     &kp UNDERSCORE
 &sl 2       &sk LCTRL   &sk LSHFT   &sk LGUI    &kp BSPC    &trans          &kp F2      &kp COMMA   &kp UP      &kp DOT     &kp QUESTION
 &kp LC(A)   &sl 8       &mo 3       &sk LALT    &kp ENTER   &trans          &mkp LCLK   &kp LEFT    &kp DOWN    &kp RIGHT   &kp ENTER
 &kp LC(Y)   &kp LC(Z)   &kp LC(X)   &kp LC(C)   &kp LC(V)   &trans          &kp PLUS    &kp HOME    &kp END     &kp MINUS   &trans  
@@ -50,10 +50,10 @@
         XFUN {
             display-name = "Extra Functions";
             bindings = <
-                    &kp F17             &kp LEFT            &kp RIGHT           &kp LC(P)           &trans                  &trans                  &kp LG(LA(LS(F2)))      &kp LG(LA(LS(F3)))      &kp LG(LA(LS(F4)))     
-&kp LA(SPC)         &kp UP              &kp DOWN            &kp F18             &kp F19             &trans                  &kp LG(LA(LS(F5)))      &kp LG(LA(LS(F6)))      &kp LG(LA(LS(F7)))      &kp LG(LA(LS(F8)))      &kp LG(LA(LS(F9)))
-&kp LG(LA(LS(F24))) &kp LG(LA(LS(F22))) &kp LG(LA(LC(F5)))  &kp F20             &kp F21             &trans                  &kp LG(LA(LS(F10)))     &kp LG(LA(LS(F11)))     &kp LG(LA(LS(F12)))     &kp LG(LA(LS(F13)))     &kp LG(LA(LS(F14)))
-&kp LA(F4)          &kp LG(LA(LC(F2)))  &kp LG(LA(LC(F3)))  &kp F22             &kp F23             &trans                  &kp LG(LA(LS(F15)))     &kp LG(LA(LS(F16)))     &kp LG(LA(LS(F17)))     &kp LG(LA(LS(F18)))     &kp LG(LA(LS(F19)))
+                    &sk LALT            &kp UP              &kp TAB             &kp DOWN            &trans                  &kp LG(LA(LS(F1)))      &kp LG(LA(LS(F2)))      &kp LG(LA(LS(F3)))      &kp LG(LA(LS(F4)))     
+&kp LG(LA(LC(F5)))  &kp LA(SPC)         &kp F17             &kp F18             &kp F19             &trans                  &kp LG(LA(LS(F5)))      &kp LG(LA(LS(F6)))      &kp LG(LA(LS(F7)))      &kp LG(LA(LS(F8)))      &kp LG(LA(LS(F9)))
+&kp LC(P)           &kp LG(LA(LS(F22))) &kp F20             &kp F21             &kp F22             &trans                  &kp LG(LA(LS(F10)))     &kp LG(LA(LS(F11)))     &kp LG(LA(LS(F12)))     &kp LG(LA(LS(F13)))     &kp LG(LA(LS(F14)))
+&kp LA(F4)          &kp LG(LA(LC(F2)))  &kp LG(LA(LC(F3)))  &kp F23             &kp F24             &trans                  &kp LG(LA(LS(F15)))     &kp LG(LA(LS(F16)))     &kp LG(LA(LS(F17)))     &kp LG(LA(LS(F18)))     &kp LG(LA(LS(F19)))
                                                             &kp LG(LA(LC(F6)))  &kp LG(LA(LC(F7)))  &kp LG(LA(LC(F8)))      &kp LG(LA(LS(F20)))     &kp LG(LA(LS(F21)))     &kp LG(LA(LS(F22)))        
             >;
         };
@@ -83,7 +83,7 @@
         NUM1 {
             display-name = "Base numbers";
             bindings = <
-                &kp N1      &kp N2      &kp N3      &kp N4      &trans              &kp N8  &kp N9          &kp N0      &kp LCLK
+                &kp N1      &kp N2      &kp N3      &kp N4      &trans              &kp N8  &kp N9          &kp N0      &mkp LCLK
 &ht ENTER BSPC  &kp N5      &kp N6      &kp N7      &kp N8      &trans              &kp N7  &kp LS(COMMA)   &kp UP      &kp LS(DOT) &kp F
 &kp EQUAL       &kp N9      &kp N0      &kp COMMA   &kp DOT     &trans              &kp N6  &kp LEFT        &kp DOWN    &kp RIGHT   &kp T
 &kp TAB         &kp PLUS    &kp MINUS   &kp STAR    &kp SLASH   &trans              &kp N1  &kp N2          &kp N3      &kp N4      &kp N5
@@ -152,7 +152,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HOLD_TAP_AltSpace";
             #binding-cells = <2>;
-            tapping-term-ms = <150>;
+            tapping-term-ms = <50>;
             quick-tap-ms = <0>;
             flavor = "tap-preferred";
             bindings = <&kp>, <&kp>;
@@ -161,7 +161,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
-            tapping-term-ms = <125>;
+            tapping-term-ms = <70>;
             bindings = <&mo>, <&sl>;
             display-name = "Mo-Sl";
         };
@@ -185,10 +185,10 @@
     combos {
         compatible = "zmk,combos";
 
-        combo_DEL {
+        combo_LCTRL {
             timeout-ms = <50>;
             key-positions = <11 12 13>;
-            bindings = <&kp DEL>;
+            bindings = <&kp LCTRL>;
         };
         combo_AltTab {
             timeout-ms = <50>;
