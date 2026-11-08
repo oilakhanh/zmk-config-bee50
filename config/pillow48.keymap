@@ -18,7 +18,8 @@
 //git checkout 7bd6394
 //F13-F16 
 //&kp LA(LC(F2))  &kp LA(LC(F4)) &kp LA(LC(F1)) &kp LA(LC(F3))
-//git add . && git commit -m "Fix ht 100ms" && git push
+//cd zmk-config-pillow48
+//git add . && git commit -m "Fix MODS" && git push
 
 / {
 
@@ -31,7 +32,7 @@
 &kp N1  &kp N2  &kp N3  &kp N4  &none                       &kp N8  &kp N9   &kp N0   &kp MINUS
 &kp Q   &kp W   &kp E   &kp R   &kp T   &none               &kp Y   &kp U    &kp I    &kp O         &kp P    
 &kp A   &kp S   &kp D   &kp F   &kp G   &none               &kp H   &kp J    &kp K    &kp L         &kp SINGLE_QUOTE
-&kp TAB &kp Z   &kp X   &kp C   &kp V   &none               &kp B   &kp N    &kp M    &kp CAPSLOCK  &kp RALT
+&kp TAB &kp Z   &kp X   &kp C   &kp V   &none               &kp B   &kp N    &kp M    &kp CAPSLOCK  &mo 1
                 &mo_sl 5 7  &mo 1   &ht LSHFT SPC           &mo 5   &kp SPC  &mo 4
             >;            
         };
@@ -39,11 +40,11 @@
         MODS {
             display-name = "Mods and Navigation";
             bindings = <
-            &kp ESC     &kp LEFT    &kp LGUI    &kp RIGHT   &trans          &kp STAR    &kp BSPC    &kp DEL     &kp UNDERSCORE
-&sl 2       &sk LCTRL   &sk LSHFT   &sk LGUI    &kp BSPC    &trans          &kp F2      &kp COMMA   &kp UP      &kp DOT     &kp QUESTION
-&kp LC(A)   &sl 8       &mo 3       &sk LALT    &kp ENTER   &trans          &mkp LCLK   &kp LEFT    &kp DOWN    &kp RIGHT   &kp ENTER
-&kp LC(Y)   &kp LC(Z)   &kp LC(X)   &kp LC(C)   &kp LC(V)   &trans          &kp PLUS    &kp HOME    &kp END     &kp MINUS   &trans  
-                                    &trans      &trans      &trans          &kp SPC     &mo 9       &trans
+            &kp ESC     &kp LEFT    &kp LGUI    &kp RIGHT   &trans          &kp STAR        &kp BSPC    &kp DEL     &kp UNDERSCORE
+&sl 2       &sk LCTRL   &sk LSHFT   &sk LGUI    &kp BSPC    &trans          &kp QUESTION    &kp COMMA   &kp UP      &kp DOT     &kp RALT
+&sk LALT    &sl 8       &mo 3       &kp TAB     &kp ENTER   &trans          &mkp LCLK       &kp LEFT    &kp DOWN    &kp RIGHT   &kp ENTER
+&kp LC(Y)   &kp LC(Z)   &kp LC(X)   &kp LC(C)   &kp LC(V)   &trans          &kp PLUS        &kp HOME    &kp END     &kp MINUS   &trans  
+                                    &trans      &trans      &trans          &kp SPC         &mo 9       &kp RCTRL
             >;
         };
 
@@ -61,31 +62,31 @@
         MOUSE {
             display-name = "Mouse";
            bindings = <
-        &trans  &trans  &trans  &trans  &trans              &msc MOVE_X(-20)    &msc MOVE_Y(20)                     &msc MOVE_Y(-20)    &msc MOVE_X(20)        
-&trans  &kp F1  &trans  &kp F4  &kp F8  &trans              &mkp MCLK           &mmv (MOVE_X(-800)|MOVE_Y(-800))    &mmv MOVE_Y(-1000)  &mmv (MOVE_X(800)|MOVE_Y(-800))   &mkp RCLK
-&kp F3  &kp F7  &trans  &kp F2  &kp F12 &trans              &mkp LCLK           &mmv MOVE_X(-1000)                  &mmv MOVE_Y(1000)   &mmv MOVE_X(1000)                 &trans
-&kp F9  &kp F10 &trans  &kp F5  &kp F11 &trans              &trans              &mmv (MOVE_X(-800)|MOVE_Y(800))     &msc MOVE_X(50)     &mmv (MOVE_X(800)|MOVE_Y(800))    &trans
-                        &kp F6  &trans  &kp INS             &trans              &trans                              &trans
+        &trans  &trans  &trans  &trans  &trans                                              &msc MOVE_X(-20)    &msc MOVE_Y(20)                     &msc MOVE_Y(-20)    &msc MOVE_X(20)        
+&kp F1          &kp F2          &kp F3  &kp F4      &kp F5              &trans              &mkp MCLK           &mmv (MOVE_X(-800)|MOVE_Y(-800))    &mmv MOVE_Y(-1000)  &mmv (MOVE_X(800)|MOVE_Y(-800))   &mkp RCLK
+&kp F6          &kp F7          &trans  &kp F8      &kp F9              &trans              &mkp LCLK           &mmv MOVE_X(-1000)                  &mmv MOVE_Y(1000)   &mmv MOVE_X(1000)                 &trans
+&kp KP_NUMLOCK  &kp SCROLLLOCK  &kp F10 &kp F11     &kp F12             &trans              &trans              &mmv (MOVE_X(-800)|MOVE_Y(800))     &msc MOVE_X(50)     &mmv (MOVE_X(800)|MOVE_Y(800))    &trans
+                                        &kp PG_UP   &kp INS &kp PG_DN   &trans              &trans              &trans
             >;
         };
 
         FUNC {
             display-name = "Function keys";
             bindings = <
-&bt BT_SEL 0    &bt BT_SEL 1    &bt BT_CLR  &kp RCTRL   &trans          &trans      &trans      &trans      &trans                                      
-&kp KP_NUMLOCK  &kp F1  &kp PG_UP       &kp F4  &kp F8  &trans          &sk LGUI    &sk LALT    &sk LSHFT   &sk LCTRL   &trans
-&kp F7          &kp F7  &kp PG_DN       &kp F2  &kp F12 &trans          &trans      &trans      &trans      &trans  &trans
-&kp F9          &kp F10 &kp SCROLLLOCK  &kp F5  &kp F11 &trans          &trans      &trans      &trans      &trans  &trans
-                                        &kp F6  &trans  &kp INS         &trans      &trans      &trans      
+&bt BT_SEL 0    &bt BT_SEL 1    &bt BT_CLR  &kp RCTRL       &trans              &trans      &trans      &trans      &trans                                      
+&kp F1          &kp F2          &kp F3  &kp F4      &kp F5  &trans              &sk LGUI    &sk LALT    &sk LSHFT   &sk LCTRL   &trans
+&kp F6          &kp F7          &trans  &kp F8      &kp F9  &trans              &trans      &trans      &trans      &trans  &trans
+&kp KP_NUMLOCK  &kp SCROLLLOCK  &kp F10 &kp F11     &kp F12 &trans              &trans      &trans      &trans      &trans  &trans
+                                        &kp PG_UP   &kp INS &kp PG_DN           &trans      &trans      &trans      
             >;
         };
 
         NUM1 {
             display-name = "Base numbers";
             bindings = <
-                &kp N1      &kp N2      &kp N3      &kp N4      &trans              &kp N8  &kp N9          &kp N0      &mkp LCLK
-&ht ENTER BSPC  &kp N5      &kp N6      &kp N7      &kp N8      &trans              &kp N7  &kp LS(COMMA)   &kp UP      &kp LS(DOT) &kp F
-&kp EQUAL       &kp N9      &kp N0      &kp COMMA   &kp DOT     &trans              &kp N6  &kp LEFT        &kp DOWN    &kp RIGHT   &kp T
+                &kp N1      &kp N2      &kp N3      &kp N4      &trans              &kp N8  &kp N9          &kp N0      &kp F
+&ht ENTER BSPC  &kp N5      &kp N6      &kp N7      &kp N8      &trans              &kp N7  &kp LS(COMMA)   &kp UP      &kp LS(DOT) &kp T
+&kp EQUAL       &kp N9      &kp N0      &kp COMMA   &kp DOT     &trans              &kp N6  &kp LEFT        &kp DOWN    &kp RIGHT   &mkp LCLK
 &kp TAB         &kp PLUS    &kp MINUS   &kp STAR    &kp SLASH   &trans              &kp N1  &kp N2          &kp N3      &kp N4      &kp N5
                                         &trans      &mo 10      &trans              &trans  &trans          &trans 
             >;
@@ -187,13 +188,26 @@
 
         combo_LCTRL {
             timeout-ms = <50>;
-            key-positions = <11 12 13>;
+            key-positions = <21 22 23>;
             bindings = <&kp LCTRL>;
         };
         combo_AltTab {
             timeout-ms = <50>;
             key-positions = <23 24>;
             bindings = <&kp LA(TAB)>;
+            layers = <0>;
+        };
+        combo_CtrlA {
+            timeout-ms = <50>;
+            key-positions = <9 10>;
+            bindings = <&kp LC(A)>;
+            layers = <0>;
+        };
+        combo_CtrlS {
+            timeout-ms = <50>;
+            key-positions = <9 10 11>;
+            bindings = <&kp LC(S)>;
+            layers = <0>;
         };
         combo_LALT {
             timeout-ms = <50>;
